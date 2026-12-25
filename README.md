@@ -1,10 +1,11 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/gloss-dark.svg">
-  <img alt="Joel Vázquez López, AI linguist working on NLP and machine learning. Example (1): Joel studies how language is learned by Transformers, tagged with parts of speech and semantic roles." src="assets/gloss-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/attention-dark.svg">
+  <img alt="Joel Vázquez López, AI linguist working on NLP and machine learning. Real attention weights from BERT-base, layer 3, head 10, for each word of: Joel studies how language is learned by Transformers. The verb learned puts 0.93 of its attention on language." src="assets/attention-light.svg" width="100%">
 </picture>
 
 Master's student in Language Technology at Uppsala University, working where linguistics meets NLP and machine learning.
-In (1), *language* is the subject of *learned*, but the one doing the learning is *Transformers*.
+In that sentence, *language* is the subject of *learned*, but the one doing the learning is *Transformers*.
+The figure is BERT reading it, with real weights: in layer 3, head 10, *learned* puts 93% of its attention on *language*.
 How models tell the grammatical subject from who actually did what is my research.
 
 <picture>
