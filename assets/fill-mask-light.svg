@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 272" width="960" height="272" role="img" aria-label="BERT fill-mask predictions. [MASK] studies how language is learned by Transformers.: it 0.43, he 0.25, she 0.18, this 0.02, and 0.00; Joel studies how [MASK] is learned by Transformers.: language 0.07, it 0.07, this 0.05, english 0.04, speech 0.03; Joel studies how language is learned by [MASK].: humans 0.11, children 0.09, people 0.09, others 0.08, animals 0.06">
+<style>
+.f{animation:f .7s ease-out both}
+.d{stroke-dasharray:1;animation:d 1s ease-in-out both}
+.g{transform-box:fill-box;transform-origin:left center;animation:g 1s cubic-bezier(.3,.7,.2,1) both}
+@keyframes f{from{opacity:0}}
+@keyframes d{from{stroke-dashoffset:1}}
+@keyframes g{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.s{opacity:0;animation:s 12.600000000000001s linear infinite both}
+.b{transform-box:fill-box;transform-origin:left center;animation:b 12.600000000000001s cubic-bezier(.3,.7,.2,1) infinite both}
+@keyframes s{0%{opacity:0}2%{opacity:1}31%{opacity:1}33.3%{opacity:0}100%{opacity:0}}
+@keyframes b{0%,2%{transform:scaleX(0)}12%,100%{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.s,.b{animation:none}.s{opacity:0}.s2{opacity:1}}
+</style>
+<text x="8" y="22" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#59636e">fill-mask · bert-base-uncased · top 5</text>
+<line x1="8" y1="38" x2="952" y2="38" stroke="#d1d9e0"/>
+<g class="s s0" style="animation-delay:0.0s">
+<text x="8" y="80" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="21" fill="#1f2328"><tspan fill="#bc4c00">[MASK]</tspan> studies how language is learned by Transformers.</text>
+<text x="8" y="123" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#1f2328">it</text>
+<rect x="150" y="115" width="740" height="6" fill="#d1d9e0"/>
+<rect class="b" style="animation-delay:0.0s" x="150" y="115" width="530.9" height="6" fill="#bc4c00"/>
+<text x="952" y="123" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#1f2328">0.43</text>
+<text x="8" y="153" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#59636e">he</text>
+<rect x="150" y="145" width="740" height="6" fill="#d1d9e0"/>
+<rect class="b" style="animation-delay:0.0s" x="150" y="145" width="304.0" height="6" fill="#59636e"/>
+<text x="952" y="153" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#59636e">0.25</text>
+<text x="8" y="183" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#59636e">she</text>
+<rect x="150" y="175" width="740" height="6" fill="#d1d9e0"/>
+<rect class="b" style="animation-delay:0.0s" x="150" y="175" width="216.4" height="6" fill="#59636e"/>
+<text x="952" y="183" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#59636e">0.18</text>
+<text x="8" y="213" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#59636e">this</text>
+<rect x="150" y="205" width="740" height="6" fill="#d1d9e0"/>
+<rect class="b" style="animation-delay:0.0s" x="150" y="205" width="19.0" height="6" fill="#59636e"/>
+<text x="952" y="213" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#59636e">0.02</text>
+<text x="8" y="243" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#59636e">and</text>
+<rect x="150" y="235" width="740" height="6" fill="#d1d9e0"/>
+<rect class="b" style="animation-delay:0.0s" x="150" y="235" width="3.0" height="6" fill="#59636e"/>
+<text x="952" y="243" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#59636e">0.00</text>
+</g>
+<g class="s s1" style="animation-delay:4.2s">
+<text x="8" y="80" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="21" fill="#1f2328">Joel studies how <tspan fill="#bc4c00">[MASK]</tspan> is learned by Transformers.</text>
+<text x="8" y="123" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#1f2328">language</text>
+<rect x="150" y="115" width="740" height="6" fill="#d1d9e0"/>
+<rect class="b" style="animation-delay:4.2s" x="150" y="115" width="90.2" height="6" fill="#bc4c00"/>
+<text x="952" y="123" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#1f2328">0.07</text>
+<text x="8" y="153" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#59636e">it</text>
+<rect x="150" y="145" width="740" height="6" fill="#d1d9e0"/>
+<rect class="b" style="animation-delay:4.2s" x="150" y="145" width="88.7" height="6" fill="#59636e"/>
+<text x="952" y="153" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#59636e">0.07</text>
+<text x="8" y="183" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#59636e">this</text>
+<rect x="150" y="175" width="740" height="6" fill="#d1d9e0"/>
+<rect class="b" style="animation-delay:4.2s" x="150" y="175" width="64.6" height="6" fill="#59636e"/>
+<text x="952" y="183" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#59636e">0.05</text>
+<text x="8" y="213" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#59636e">english</text>
+<rect x="150" y="205" width="740" height="6" fill="#d1d9e0"/>
+<rect class="b" style="animation-delay:4.2s" x="150" y="205" width="43.7" height="6" fill="#59636e"/>
+<text x="952" y="213" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#59636e">0.04</text>
+<text x="8" y="243" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#59636e">speech</text>
+<rect x="150" y="235" width="740" height="6" fill="#d1d9e0"/>
+<rect class="b" style="animation-delay:4.2s" x="150" y="235" width="42.4" height="6" fill="#59636e"/>
+<text x="952" y="243" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#59636e">0.03</text>
+</g>
+<g class="s s2" style="animation-delay:8.4s">
+<text x="8" y="80" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="21" fill="#1f2328">Joel studies how language is learned by <tspan fill="#bc4c00">[MASK]</tspan>.</text>
+<text x="8" y="123" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#1f2328">humans</text>
+<rect x="150" y="115" width="740" height="6" fill="#d1d9e0"/>
+<rect class="b" style="animation-delay:8.4s" x="150" y="115" width="129.7" height="6" fill="#bc4c00"/>
+<text x="952" y="123" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#1f2328">0.11</text>
+<text x="8" y="153" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#59636e">children</text>
+<rect x="150" y="145" width="740" height="6" fill="#d1d9e0"/>
+<rect class="b" style="animation-delay:8.4s" x="150" y="145" width="115.5" height="6" fill="#59636e"/>
+<text x="952" y="153" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#59636e">0.09</text>
+<text x="8" y="183" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#59636e">people</text>
+<rect x="150" y="175" width="740" height="6" fill="#d1d9e0"/>
+<rect class="b" style="animation-delay:8.4s" x="150" y="175" width="108.0" height="6" fill="#59636e"/>
+<text x="952" y="183" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#59636e">0.09</text>
+<text x="8" y="213" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#59636e">others</text>
+<rect x="150" y="205" width="740" height="6" fill="#d1d9e0"/>
+<rect class="b" style="animation-delay:8.4s" x="150" y="205" width="103.0" height="6" fill="#59636e"/>
+<text x="952" y="213" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#59636e">0.08</text>
+<text x="8" y="243" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="16" fill="#59636e">animals</text>
+<rect x="150" y="235" width="740" height="6" fill="#d1d9e0"/>
+<rect class="b" style="animation-delay:8.4s" x="150" y="235" width="68.1" height="6" fill="#59636e"/>
+<text x="952" y="243" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#59636e">0.06</text>
+</g>
+</svg>

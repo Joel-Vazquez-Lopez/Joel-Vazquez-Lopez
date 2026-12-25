@@ -25,6 +25,14 @@ Weights are renormalised over the words, leaving out `[CLS]` and `[SEP]`.
 - Master's thesis on LLM post-training within SE.LLMA, with Linköping University, from 2027
 - [Safe Adaptive Context and TACER](https://aclanthology.org/2026.groundlm-1.33/), GroundLM @ EMNLP 2026 · [code](https://github.com/Joel-Vazquez-Lopez/TACER-Adaptive-RAG)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/fill-mask-dark.svg">
+  <img alt="BERT fill-mask predictions for the same sentence. Asked who language is learned by, bert-base-uncased answers humans 0.11, children 0.09, people 0.09, others 0.08, animals 0.06." src="assets/fill-mask-light.svg" width="100%">
+</picture>
+
+Same sentence, three blanks, BERT's real top-5 guesses. Asked who language is learned by, it says *humans*, *children*, *people*.
+*Transformers* doesn't make its top five. Yet.
+
 [Website](https://joel-vazquez-lopez.github.io) · [En español](https://joel-vazquez-lopez.github.io/es) ·
 [Hugging Face](https://huggingface.co/Jovaz) · [LinkedIn](https://www.linkedin.com/in/joel-vazquez-b1782b354/) ·
 joelvazquezlopez03@gmail.com
