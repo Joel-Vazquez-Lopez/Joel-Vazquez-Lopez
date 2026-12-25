@@ -4,10 +4,11 @@
 [YouTube](https://www.youtube.com/@joelvazquez-AI) · [Hugging Face](https://huggingface.co/Jovaz) ·
 [LinkedIn](https://www.linkedin.com/in/joel-vazquez-b1782b354/) · joelvazquezlopez03@gmail.com
 
-AI linguist: Master's student in Language Technology at Uppsala University, working where linguistics meets NLP and
-machine learning. I study how Transformers work out who did what to whom. Take *Joel studies how language is learned
-by Transformers*: *language* is the subject of *learned*, but *Transformers* did the learning. Below, BERT reads that
-sentence (real weights, layer 3, head 10), then fills in its blanks.
+I study how language models learn language: the representations they build, and how they work out *who did what to
+whom*. Master's student in Language Technology at Uppsala University, first author at GroundLM @ EMNLP 2026, and I
+teach machine learning for language on YouTube.
+
+Below, BERT reads one sentence about my work and fills in its blanks. The weights are real.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/attention-dark.svg">
